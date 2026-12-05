@@ -9,8 +9,8 @@ Begin global styles
     /* 
     Shrink default font size to 10 px
     (16px * 62.5% = 10px)
-    Makes rem measurements more intuitive down below:
-    1rem = 10px, 1.6rem = 16px, etc.
+    Makes rem measurements more intuitive down below
+    e.g.; 1rem = 10px, 1.6rem = 16px, etc.
     */
 html {
     font-size: 62.5%;
@@ -26,7 +26,8 @@ body {
 main {
     flex: 1;
 }
-h1 {
+h1,
+h2 {
     color: #1F3B5B;
     font-size: 4rem;
 }
@@ -52,11 +53,21 @@ Begin styles for page hero sections
     gap: 2rem;
     padding: 4rem 2rem 1rem;
 }
+.hero-text,
+.career-journey {
+    width: 100%;
+    max-width: 1250px;
+    margin-inline: auto;
+}
+.hero-text {
+    min-height: 275px;
+    align-content: center;
+}
 .hero-text h1,
 .hero-text h2,
 .hero-text p {
     color: white;
-    max-width: 500px;
+    max-width: 700px;
 }
 .hero-text h1,
 .hero-text h2 {
@@ -64,22 +75,13 @@ Begin styles for page hero sections
     font-family: Montserrat, sans-serif;
 }
 .hero-text h2 {
-    font-weight: 600;
+    font-weight: 500;
+    font-size: 24pt;
     max-width: fit-content;
 }
 .hero-text p {
     /* Custom font Open Sans from Google Fonts with fallback */
     font-family: Open Sans, sans-serif;
-}
-.career-hero .hero-text,
-.contact-page-hero .hero-text,
-.reflect-hero .hero-text {
-    align-self: stretch;
-    margin-top: 0;
-}
-.career-hero .hero-text h2,
-.reflect-hero .hero-text h2 {
-    font-size: xx-large;
 }
 .contact-page-hero .hero-text h2 {
     font-size: large;
@@ -93,7 +95,7 @@ Begin styles for page hero sections
     /* Custom font Open Sans from Google Fonts with fallback */
     font-family: Open Sans, sans-serif;
     color: #4B688A;
-    font-size: xx-small;
+    font-size: small;
     text-align: right;
     margin-top: auto;
     margin-left: 0;
@@ -117,8 +119,7 @@ Begin index.html styles
     margin-bottom: 2rem;
     display: flex;
     justify-content: center;
-    align-items: center;
-    padding: 1.2rem 2.4rem;
+    align-items: center;    
     width: 15rem;
     background-color: #FFFFFF;
     /* Custom font Montserrat from Google Fonts with fallback */
@@ -126,11 +127,12 @@ Begin index.html styles
     font-weight: bold;
     border-radius: 4px;
     transition: transform 0.2s ease;
-    cursor: pointer;
 }
 .hero-button a {
     text-decoration: none;
     color: #4B688A;
+    padding: 1.2rem 2.4rem;
+    display: block;
 }
 .hero-button:hover {
     transform: scale(1.1);
@@ -174,6 +176,7 @@ Begin about.html styles
 .about-page-grid {
     display: grid;
     width: 100%;
+    align-content: start;
 }
 .print-name {
     display: none;
@@ -197,11 +200,11 @@ Begin about.html styles
     line-height: 1.6;
 }
 .bio-content h1,
-.career-overview-content h1 {
+.career-overview-content h2 {
     /* Custom font Montserrat from Google Fonts with fallback */
     font-family: Montserrat, sans-serif;
-    text-align: left;
-    /* Custom styles for h1 elements */
+    text-align: center;
+    /* Custom styles for h1/h2 elements */
     text-decoration: underline;
 }
 .bio-content p,
@@ -268,8 +271,7 @@ Begin about.html styles
     width: 19rem;
     display: flex;
     justify-content: center;
-    align-items: center;
-    padding: 1.2rem 2.4rem;
+    align-items: center;    
     background-color: #E9EEF4;
     /* Custom font Montserrat from Google Fonts with fallback */
     font-family: Montserrat, sans-serif;
@@ -287,6 +289,8 @@ Begin about.html styles
 .resume-button a {
     text-decoration: none;
     color:#4B688A;
+    padding: 1.2rem 2.4rem;
+    display: block;
 }
 .career-overview-table-container {
     grid-column: 1 / -1;
@@ -296,8 +300,9 @@ Begin about.html styles
     flex-direction: column;
     align-items: center;
 }
-.career-overview-table-container caption {
+.career-overview-table caption {
     font-size: x-large;
+    padding-bottom: 1rem;
     /* Custom font Open Sans from Google Fonts with fallback */
     font-family: Open Sans, sans-serif;
     color: #1F3B5B;
@@ -350,19 +355,22 @@ Begin career.html styles
     /* Custom font Open Sans from Google Fonts with fallback */
     font-family: Open Sans, sans-serif;
     padding: 3rem 10rem;
+    max-width: 1440px;
+    margin-inline: auto;
 }
 .career-journey h1 {
-    font-size: x-large;
+    font-size: 16pt;
     color: #1F3B5B;
     /* Custom style for h1 elements */
-    text-shadow: 2px 2px 3px #4B688A;
+    text-decoration: underline;
+    text-align: center;
 }
 .career-journey h2 {
-    font-size: large;
+    font-size: medium;
     font-weight: 400;
     color: #4B688A;
-    /* Custom style for h2 elements */
-    text-decoration: underline;
+    /* Custom style for h2 elements */    
+    text-shadow: 2px 2px 3px #4B688A;
 }
 .career-journey-list li {
     font-size: 1.6rem;
@@ -370,8 +378,9 @@ Begin career.html styles
 }
 .career-detail {
     display: grid;
-    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-columns: 1fr 3fr 1fr;
     align-items: center;
+    margin: 3rem 0;
 }
 .career-logo-container {
     display: flex;
@@ -546,15 +555,19 @@ Begin contact.html styles
 }
 .contact-page-content {
     display: flex;
+    flex-direction: column;
     flex-wrap: wrap;
     justify-content: space-around;
     align-items: center;
+    width: 100%;
+    max-width: 1250px;
+    margin-inline: auto;
 }
 .quick-contact-info-container {
     /* Custom font Open Sans from Google Fonts with fallback */
    font-family: Open Sans, sans-serif;
    display: flex;
-   flex-direction: column;
+   /* flex-direction: column; */
    justify-content: space-between;
    padding: 2rem;
 }
@@ -564,8 +577,12 @@ Begin contact.html styles
     font-size: 1.5rem;
 }
 .quick-contact-info-container p:nth-of-type(even) {
-    text-indent: 2em;
+    text-indent: 1em;
     font-weight: 400;
+}
+.quick-contact-info-container p:nth-of-type(3),
+.quick-contact-info-container p:nth-of-type(5) {
+    padding-left: 2rem;
 }
 .contact-form-container {
     min-height: 500px;
@@ -643,7 +660,7 @@ Begin footer styles
 .footer div {
     display: flex;
     align-items: center;
-    font-size: 1rem;
+    font-size: small;
     color: #E9EEF4;
     margin: 1rem 1.5rem;
 }
@@ -692,11 +709,13 @@ Print queries
         .print-name {
             display: block;
         }
-        .print-name h1 {
+        .print-name p {
             color: black;
+            font-size: xx-large;
+            font-weight: 700;
         }
         .bio-content h1,
-        .career-overview-content h1 {
+        .career-overview-content h2 {
             width: auto;
             color: black;
             font-size: 14pt;

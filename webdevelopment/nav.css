@@ -4,6 +4,9 @@
     align-items: center;
     position: relative;
     background-color: #FFFFFF;
+    width: 100%;
+    max-width: 1250px;
+    margin-inline: auto;
 }
 .nav-list {
     display: flex;
@@ -26,42 +29,52 @@
     color: #4B688A;
     text-decoration: none;
     border-bottom: 3px solid transparent;
-    transition: background-color 0.3s ease-in,
-                border-bottom-color 0.3s ease-in;
+    transition: background-color 0.3s ease,
+                border-bottom-color 0.3s ease;
 }
 .nav-list li a:hover,
 .mobile-nav-list li a:hover {
     background-color: #E9EEF4;
     border-bottom-color: #1F3B5B;
 }
+.nav-list li {
+    position: relative;
+}
+.nav-list li:hover .nav-dropdown {
+    display: block;
+}
+.nav-dropdown {
+    display: none;
+    background-color: #FFFFFF;
+    width: max-content;
+    min-width: 100%;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+    z-index: 1000;
+}
 .nav-dropdown li {
     /* Custom font Open Sans from Google Fonts with fallback */
     font-family: Open Sans, sans-serif;
     color: #4B688A;
     text-decoration: none;
-    transition: background-color 0.3s ease-in;
+    transition: background-color 0.3s ease;
 }
-.nav-list li {
-    position: relative;
+.nav-dropdown li a {
+    padding: 1.2rem 2rem;
 }
-.nav-dropdown {
-    background-color: #FFFFFF;
-    width: 100%;
-    position: absolute;
-    text-align: center;
-    padding: 0;
-    display: none;
-}
-.nav-list li:hover .nav-dropdown {
-    display: block;
-}
+
+/* 
+Mobile nav menu 
+*/
 .hamburger {
     display: none;
     font-size: x-large;
     color: #1F3B5B;
 }
-
-/* Mobile nav menu */
 .mobile-nav-list {
     /* Mabile nav is hidden until the hamburger is tapped */
     display: none;
