@@ -84,94 +84,96 @@
                     <p>Columbia, MO</p>
                 </div>
                 <div class="contact-form-container">
-                    <form action="mailto:adam.hemmann@gmail.com?Subject=Contact%20Form" 
+                    <form action="mailto:adam.hemmann@gmail.com?Subject=Contact%20Form"
                           method="post"
                           enctype="text/plain"
-                          class="contact-form">
-                        <h1 class="contact-form-title">Send me a message!</h1>
-                        <p class="form-required-label">*All fields are required</p>
+                          class="contact-form"
+                          aria-labelledby="contact-form-title">
+                        <h1 id="contact-form-title">Send me a message</h1>
+                        <p class="form-intro">
+                            Fields marked “required” must be completed.
+                        </p>
                         <div class="form-row-names">
-                            <div>
-                                <label for="form-name-prefix">Prefix: </label>
-                                <select name="form-name-prefix" id="form-name-prefix">
-                                    <option value="" disabled selected>Select a prefix</option>
-                                    <option value="Mr">Mr.</option>
-                                    <option value="Ms">Ms.</option>
-                                    <option value="Mrs">Mrs.</option>
-                                    <option value="Dr">Dr.</option>
-                                    <option value="Prof">Prof.</option>
-                                    <option value="Rev">Rev.</option>
-                                    <option value="Fr">Fr.</option>
-                                    <option value="Hon">Hon.</option>
-                                    <option value="Atty">Atty.</option>
-                                </select>
-                            </div>
-                            <div>                    
-                                <label for="form-firstname">First name: </label>
-                                <input type="text" 
+                            <div class="form-field">
+                                <label for="form-firstname">
+                                    First name (required)
+                                </label>
+                                <input type="text"
                                        id="form-firstname"
-                                       name="form-firstname"
-                                       placeholder="First name"
+                                       name="first-name"
+                                       autocomplete="given-name"
                                        required>
                             </div>
-                            <div>
-                                <label for="form-lastname">Last name: </label>
-                                <input type="text" 
+                            <div class="form-field">
+                                <label for="form-lastname">
+                                    Last name (required)
+                                </label>
+                                <input type="text"
                                        id="form-lastname"
-                                       name="form-lastname"
-                                       placeholder="Last name"
+                                       name="last-name"
+                                       autocomplete="family-name"
                                        required>
                             </div>
                         </div>
 
-                        <div class="form-row-email">
-                            <div>
-                                <label for="form-email">Email address: </label>
-                                <input type="email" 
-                                       id="form-email"
-                                       name="form-email" 
-                                       placeholder="Email address" 
-                                       required>
-                            </div>
+                        <div class="form-field">
+                            <label for="form-email">
+                                Email address (required)
+                            </label>
+                            <input type="email"
+                                   id="form-email"
+                                   name="email"
+                                   autocomplete="email"
+                                   required>
                         </div>
 
-                        <div class="form-row-message">
-                            <div>
-                                <label for="form-message">Message: </label>
-                                <textarea id="form-message" 
-                                          name="form-message" 
-                                          placeholder="Type your message here" 
-                                          required></textarea>
-                            </div>
+                        <div class="form-field">
+                            <label for="form-message">
+                                Message (required)
+                            </label>
+                            <textarea id="form-message"
+                                      name="message"
+                                      rows="7"
+                                      required></textarea>
                         </div>
-                        <div class="form-row-howfind">
-                            <p class="form-radio-label">How did you find me?</p>
-                            <div>
-                                <input type="radio" 
-                                    id="facebook"
-                                    name="how-find-question"
-                                    value="Facebook"
-                                    required>
-                                <label for="facebook">Facebook</label>
-                                <input type="radio"
-                                    id="linkedin"
-                                    name="how-find-question"
-                                    value="LinkedIn"
-                                    required>
-                                <label for="linkedin">LinkedIn</label>
-                                <input type="radio"
-                                    id="other"
-                                    name="how-find-question"
-                                    value="Other"
-                                    required>
-                                <label for="other">Other</label>
-                            </div>
-                        </div>
+                        <fieldset class="form-referral">
+                            <legend>How did you find me? (optional)</legend>
 
-                        <div class="form-row-submit">
-                            <input type="submit" value="Submit">
-                        </div>
-
+                            <div class="radio-options">
+                                <label class="radio-option" for="facebook">
+                                    <input type="radio"
+                                           id="facebook"
+                                           name="how-find"
+                                           value="Facebook">
+                                    Facebook
+                                </label>
+                                <label class="radio-option" for="linkedin">
+                                    <input type="radio"
+                                           id="linkedin"
+                                           name="how-find"
+                                           value="LinkedIn">
+                                    LinkedIn
+                                </label>
+                                <label class="radio-option" for="other">
+                                    <input type="radio"
+                                           id="other"
+                                           name="how-find"
+                                           value="Other">
+                                    Other
+                                </label>
+                            </div>
+                        </fieldset>
+                        <p id="email-app-note" class="form-note">
+                            This form uses your email application to prepare a message.
+                            You will need to send it there.
+                            You can also
+                            <a href="mailto:adam.hemmann@gmail.com">email me directly</a>.
+                        </p>
+                        <button type="submit"
+                                class="contact-submit"
+                                aria-describedby="email-app-note">
+                            Continue to email
+                        </button>
                     </form>
                 </div>
             </section>
