@@ -77,8 +77,7 @@
             </section>
 
             <section class="career-journey">
-                <div class="career-detail" id="career-detail1">
-                    <input type="checkbox" id="career-hidden-detail-toggle1" hidden>
+                <div class="career-detail">
                     <div class="career-logo-container">
                         <img src="images/MS365Logo.png" class="career-icon1" alt="Microsoft Dynamics 365 logo">
                     </div>
@@ -91,11 +90,10 @@
                             <li>Support company goals through strategic planning and process improvement</li>
                         </ul>
                     </div>
-                    <div class="detail-toggle-container">
-                        <label for="career-hidden-detail-toggle1" class="career-detail-button">Learn More ▽</label>
-                    </div>
-                    <div class="hidden-item-container">
-                        <p>
+                    <details class="career-more">
+                        <summary>Learn more about Purchasing & Systems</summary>
+                        <div class="career-description">
+                            <p>
                             After nearly two years in the Warehouse Manager role, our Columbia
                             production facility finally reached a size that required its own dedicated
                             purchasing manager. Previously, there had been only one purchasing
@@ -105,12 +103,12 @@
                             to the much more modern Microsoft Dynamics 365 Business Central. This
                             transition required numerous positions and departments working in
                             concert to ensure that everything went smoothly.
-                        </p>
-                    </div>
+                            </p>
+                        </div>
+                    </details>
                 </div>
                 <hr>
-                <div class="career-detail" id="career-detail2">
-                    <input type="checkbox" id="career-hidden-detail-toggle2" hidden>
+                <div class="career-detail">
                     <div class="career-logo-container">
                         <img src="images/mpixLogo.png" class="career-icon2" alt="Mpix logo">
                     </div>
@@ -123,11 +121,10 @@
                             <li>Led reorganization and relocation initiative during the COVID-19 pandemic</li>
                         </ul>
                     </div>
-                    <div class="detail-toggle-container">
-                        <label for="career-hidden-detail-toggle2" class="career-detail-button">Learn More ▽</label>
-                    </div>
-                    <div class="hidden-item-container">
-                        <p>
+                    <details class="career-more">
+                        <summary>Learn more about Warehouse & Logistics</summary>
+                        <div class="career-description">
+                            <p>
                             My second promotion was to the position of Warehouse Manager. In
                             response to challenges presented by the COVID-19 pandemic, the
                             company decided to reorganize which products were to be produced in
@@ -136,12 +133,12 @@
                             I was required to assist in the move of over 300 pallets out of our
                             warehouse in Columbia to the company’s other production facility in 
                             Pittsburg, Kansas.
-                        </p>
-                    </div>
+                            </p>
+                        </div>
+                    </details>
                 </div>
                 <hr>
-                <div class="career-detail" id="career-detail3">
-                    <input type="checkbox" id="career-hidden-detail-toggle3" hidden>
+                <div class="career-detail">
                     <div class="career-logo-container">
                         <img src="images/millersLogo.png" class="career-icon3" alt="Miller's Professional Imaging logo">
                     </div>
@@ -154,22 +151,21 @@
                             <li>Gained first-hand experience managing product inventory</li>
                         </ul>
                     </div>
-                    <div class="detail-toggle-container">
-                        <label for="career-hidden-detail-toggle3" class="career-detail-button">Learn More ▽</label>
-                    </div>
-                    <div class="hidden-item-container">
-                        <p>
+                    <details class="career-more">
+                        <summary>Learn more about Team Leadership</summary>
+                        <div class="career-description">
+                            <p>
                             This was my first promotion within the company, as well as my first job
                             ever in which I was leading a team of people. I was responsible for
                             establishing best practices across various areas of production. It was also
                             my responsibility to train other new, seasonal team members during our
                             seasonal hiring time each fall.
-                        </p>
-                    </div>
+                            </p>
+                        </div>
+                    </details>
                 </div>
                 <hr>
-                <div class="career-detail" id="career-detail4">
-                    <input type="checkbox" id="career-hidden-detail-toggle4" hidden>
+                <div class="career-detail">
                     <div class="career-logo-container">
                         <img src="images/millersLogo.png" class="career-icon4" alt="Miller's Professional Imaging logo">
                     </div>
@@ -182,37 +178,41 @@
                             <li>Focused on teamwork and producing a high-quality end product</li>
                         </ul>
                     </div>
-                    <div class="detail-toggle-container">
-                        <label for="career-hidden-detail-toggle4" class="career-detail-button">Learn More ▽</label>
-                    </div>
-                    <div class="hidden-item-container">
-                        <p>
+                    <details class="career-more">
+                        <summary>Learn more about Production Foundations</summary>
+                        <div class="career-description">
+                            <p>
                             My first role with the company began with me taking a seasonal position.
                             Teamwork, communication, and producing high-quality work were
                             emphasized. I was familiarized with various production processes of our
                             department, as well as cross-trained in other departments elsewhere in
                             production.
-                        </p>
-                    </div>
+                            </p>
+                        </div>
+                    </details>
                 </div>
             </section>
         </main>
         
        <!-- Page footer -->
         <footer class="footer">
-            <div class="footer-email"><img src="images/icons8-email-50.png" 
-                                           width="20"
-                                           height="20"
-                                           title="Icon from icons8.com"
-                                           alt="">ashgx6@mail.missouri.edu
+            <div class="footer-email">
+                <img src="images/icons8-email-50.png" 
+                     width="20"
+                     height="20"
+                     title="Icon from icons8.com"
+                     alt="">ashgx6@mail.missouri.edu
             </div>
-            <div class="footer-phone"><img src="images/icons8-phone-50.png" 
-                                           width="20"
-                                           height="20"
-                                           title="Icon from icons8.com"
-                                           alt="">(573) 123-4567
+            <div class="footer-phone">
+                <img src="images/icons8-phone-50.png" 
+                     width="20"
+                     height="20"
+                     title="Icon from icons8.com"
+                     alt="">(573) 123-4567
             </div>
-            <div class="footer-date">© Adam Hemmann 2026</div>
+            <div class="footer-date">
+                © Adam Hemmann 2026
+            </div>
         </footer>
     </body>
 </html>
