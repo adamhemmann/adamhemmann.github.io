@@ -571,16 +571,6 @@ Begin contact.html styles
         linear-gradient(to left, rgba(0, 0, 0, 0) 0%, rgba(31, 59, 91, 0.9) 100%),
         url("images/contacthero.png");
 }
-/* .contact-page-content {
-    display: flex;
-    flex-direction: column;
-    flex-wrap: wrap;
-    justify-content: space-around;
-    align-items: center;
-    width: 100%;
-    max-width: 1250px;
-    margin-inline: auto;
-} */
 .contact-page-content {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
@@ -590,27 +580,6 @@ Begin contact.html styles
     margin-inline: auto;
     padding: 4rem 2rem;
     align-items: start;
-}
-.quick-contact-info-container {
-    /* Custom font Open Sans from Google Fonts with fallback */
-   font-family: Open Sans, sans-serif;
-   display: flex;
-   /* flex-direction: column; */
-   justify-content: space-between;
-   padding: 2rem;
-}
-.quick-contact-info-container p {
-    color: #1F3B5B;
-    font-weight: 700;
-    font-size: 1.5rem;
-}
-.quick-contact-info-container p:nth-of-type(even) {
-    text-indent: 1em;
-    font-weight: 400;
-}
-.quick-contact-info-container p:nth-of-type(3),
-.quick-contact-info-container p:nth-of-type(5) {
-    padding-left: 2rem;
 }
     /* Ensure form colors are in-line with the rest of the site */
 .contact-form-container {
@@ -729,18 +698,6 @@ Begin contact.html styles
     background-color: #FFFFFF;
     color: #1F3B5B;
 }
-@media (min-width: 900px) {
-    .contact-page-content {
-        grid-template-columns:
-            minmax(0, 1fr) minmax(0, 2fr);
-    }
-}
-    /* Use two name columns when space permits */
-/* @media (min-width: 600px) {
-    .form-row-names {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-} */
 
 /*
 Begin footer styles 
