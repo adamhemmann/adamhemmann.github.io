@@ -18,7 +18,6 @@ html {
 body {
     margin: 0;
     padding: 0;
-    height: 100%;
     display: flex;
     flex-direction: column;
     min-height: 100vh;
@@ -47,14 +46,11 @@ Begin styles for page hero sections
     background-size: cover;
     background-position: center;
     min-height: 40rem;
-    padding-top: 10rem;
-    padding-left: 5rem;
     flex-direction: column;
     gap: 2rem;
     padding: 4rem 2rem 1rem;
 }
-.hero-text,
-.career-journey {
+.hero-text {
     width: 100%;
     max-width: 1250px;
     margin-inline: auto;
@@ -87,7 +83,6 @@ Begin styles for page hero sections
     font-size: large;
 }
 .career-hero .hero-text p,
-.contact-page-hero .hero-text p,
 .reflect-hero .hero-text p {
     font-size: large;
 }
@@ -98,7 +93,6 @@ Begin styles for page hero sections
     font-size: small;
     text-align: right;
     margin-top: auto;
-    margin-left: 0;
     padding-right: 1rem;
     padding-bottom: .5rem;
 }
@@ -140,7 +134,6 @@ Begin index.html styles
 .fav-quote-container {
     display: flex;
     min-height: 20rem;
-    height: auto;
     background-color: #E9EEF4;
     justify-content: center;
     align-items: center;
@@ -236,7 +229,6 @@ Begin about.html styles
 @media screen and (min-width: 1235px) {
     .about-headshot {
         width: 400px;
-        height: auto;
     }
 }
 .career-overview-container {
@@ -324,11 +316,6 @@ Begin about.html styles
     text-align: left;
     vertical-align: top;
 }
-.career-overview-table tr {
-    /* Custom font Open Sans from Google Fonts with fallback */
-    font-family: Open Sans, sans-serif;
-    color: #1F3B5B;
-}
 .career-overview-table thead th {
     background-color: #1F3B5B;
     color: #FFFFFF;
@@ -360,7 +347,6 @@ Begin career.html styles
 }
 .career-journey h1 {
     font-size: 16pt;
-    color: #1F3B5B;
     /* Custom style for h1 elements */
     text-decoration: underline;
     text-align: center;
@@ -372,7 +358,7 @@ Begin career.html styles
     /* Custom style for h2 elements */    
     text-shadow: 2px 2px 3px #4B688A;
 }
-    /* Define logo, job intfo, and summary dropdown columns
+    /* Define logo, job info, and summary dropdown columns
        The second row contains the expanded description */
 .career-detail {
     display: grid;
@@ -389,17 +375,14 @@ Begin career.html styles
     z-index: 1;
 }
     /* Career icon sizing via CSS for easy resizing with media queries */
-.career-icon1 {
+.career-icon1,
+.career-icon3,
+.career-icon4 {
     max-width: 90%;
     height: auto;
 }
 .career-icon2 {
     max-width: 60%;
-    height: auto;
-}
-.career-icon3,
-.career-icon4 {
-    max-width: 90%;
     height: auto;
 }
 .career-detail-container {
@@ -417,7 +400,7 @@ Begin career.html styles
     color: #1F3B5B;
 }
     /* Span the full entry and share its grid tracks
-       so the expanded summary dropdownn toggle can occupy
+       so the expanded summary dropdown toggle can occupy
        grid column 3 while the full description spans the
        entire second row when expanded */
 .career-more {
@@ -453,11 +436,10 @@ Begin career.html styles
 }
 .career-description p {
     margin: 0;
-    font-size: 1.6rem;
     line-height: 1.6;
 }
 @media (max-width: 1000px) {
-        /* On smaller screen, ensure the entries are
+        /* On smaller screens, ensure the entries are
            stacked in HTML order */
     .career-detail {
         grid-template-columns: minmax(0, 1fr);
@@ -474,16 +456,13 @@ Begin career.html styles
     }
     .career-icon1 {
         max-width: 50%;
-        height: auto;
     }
     .career-icon2 {
         max-width: 20%;
-        height: auto;
     }
     .career-icon3,
     .career-icon4 {
         max-width: 40%;
-        height: auto;
     }
 }
 @media (max-width: 768px) {
@@ -500,24 +479,18 @@ Begin career.html styles
     .career-journey-list li {
         font-size: small;
     }
-    .career-detail {
-        grid-template-columns: 1fr;
-    }
     .career-logo-container {
         padding: 2rem 0;
     }
     .career-icon1 {
         width: 50%;
-        height: auto;
     }
     .career-icon2 {
         width: 20%;
-        height: auto;
     }
     .career-icon3,
     .career-icon4 {
         width: 40%;
-        height: auto;
     }
 }
 
@@ -537,7 +510,6 @@ Begin reflection.html styles
     flex-direction: column;
 }
 .personal-reflection-container h1 {
-    color: #1F3B5B;
     /* Custom font Montserrat from Google Fonts with fallback */
     font-family: Montserrat, sans-serif;
     font-size: 2rem;
@@ -545,7 +517,6 @@ Begin reflection.html styles
     margin: 0;
 }
 .personal-reflection-container p {
-    color: #4B688A;
     /* Custom font Open Sans from Google Fonts with fallback */
     font-family: Open Sans, sans-serif;
     margin-top: 1rem;
@@ -577,7 +548,7 @@ Begin contact.html styles
     margin-inline: auto;
     padding: 4rem 2rem;
 }
-    /* Ensure form colors are in-line with the rest of the site */
+    /* Ensure form colors are in line with the rest of the site */
 .contact-form-container {
     min-width: 0;
     background-color: #E9EEF4;
@@ -611,7 +582,6 @@ Begin contact.html styles
 .contact-form .form-intro,
 .contact-form .form-note {
     color: #1F3B5B;
-    font-size: 1.6rem;
 }
     /* Clearly show which control has keyboard focus */
 .contact-form :focus-visible {
@@ -712,8 +682,6 @@ Begin footer styles
 .footer div {
     display: flex;
     align-items: center;
-    font-size: small;
-    color: #E9EEF4;
     margin: 1rem 1.5rem;
 }
 .footer div img {
@@ -740,28 +708,32 @@ Begin footer styles
 Print queries 
 */
 @media print {
-    /* Ensure all pages will print with 1in margins */
+        /* Ensure all pages will print with 1in margins */
     @page {
         margin: 1in;
     }
-    /* Hide elements that should not print for all pages */
+        /* Hide elements that should not print for all pages */
     header,
     .image-credit,
     .about-headshot,
     .about-media-container,
-    .footer-date,
     .footer img {
         display: none;
     }
-    /* Begin print query styles for footer */
-    .footer div {
+    .hero-text h1, 
+    .hero-text h2,
+    .hero-text p {
+        color: black;
+    }
+        /* Begin print query styles for footer */
+    .footer div p {
         color: black;
         font-family: serif;
     }
 
     /* Begin print query styles for about.html */
     .about-page {
-        /* Remove screen-specific layout */
+            /* Remove screen-specific layout */
         .bio-container,
         .career-overview-container {
             display: block;
@@ -769,7 +741,7 @@ Print queries
             padding: 0;
             background-color: white;
         }
-        /* Make text appropriate for printing */
+            /* Make text appropriate for printing */
         .print-name {
             display: block;
         }
@@ -792,22 +764,23 @@ Print queries
             font-size: 10pt;
             font-family: serif;
         }
-        .career-overview-list h2,
-        .career-overview-list li {
-            width: auto;
+            /* Force a page break before the table
+               so it is not cut in half when printing */
+        .career-overview-content {
+            break-after: page;
+        }
+        .career-overview-table caption,
+        .career-overview-table th,
+        .career-overview-table td {
             color: black;
+            font-family: serif;
+        }
+        .career-overview-table caption {
             font-size: 14pt;
-            font-family: serif;
         }
-        .career-overview-list ul,
-        .career-overview-list li {
-            padding: 0;
-            margin: 0;
-        }
-        .career-overview-list li {
-            color: black;
+        .career-overview-table th,
+        .career-overview-table td {
             font-size: 10pt;
-            font-family: serif;
         }
     }
     /* Begin print query styles for index.html */

@@ -23,8 +23,8 @@
     list-style: none;
 }
 .nav-link a {
-    /* Custom font Open Sans from Google Fonts */
-    font-family: Open Sans;
+    /* Custom font Open Sans from Google Fonts with fallback */
+    font-family: Open Sans, sans-serif;
     font-size: 1.6rem;
     color: #4B688A;
     text-decoration: none;
@@ -40,7 +40,8 @@
 .nav-list li {
     position: relative;
 }
-.nav-list li:hover .nav-dropdown {
+.nav-list li:hover .nav-dropdown,
+.nav-list li:focus-within .nav-dropdown {
     display: block;
 }
 .nav-dropdown {
@@ -56,13 +57,6 @@
     text-align: left;
     z-index: 1000;
 }
-.nav-dropdown li {
-    /* Custom font Open Sans from Google Fonts with fallback */
-    font-family: Open Sans, sans-serif;
-    color: #4B688A;
-    text-decoration: none;
-    transition: background-color 0.3s ease;
-}
 .nav-dropdown li a {
     padding: 1.2rem 2rem;
 }
@@ -76,7 +70,7 @@ Mobile nav menu
     color: #1F3B5B;
 }
 .mobile-nav-list {
-    /* Mabile nav is hidden until the hamburger is tapped */
+    /* Mobile nav is hidden until the hamburger is tapped */
     display: none;
     position: absolute;
     top: 100%;
@@ -92,6 +86,18 @@ Mobile nav menu
     display: none;
 }
 @media (max-width: 768px) {
+    #mobile-menu-toggle {
+        display: block;
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+    }
+    #mobile-menu-toggle:focus-visible + .hamburger {
+        outline: 3px solid #1F3B5B;
+        outline-offset: 4px;
+    }
     .hamburger {
         display: block;
         cursor: pointer;

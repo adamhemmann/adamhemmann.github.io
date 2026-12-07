@@ -13,11 +13,9 @@
         <!-- Link to external CSS files -->
         <link rel="stylesheet" href="style.css">
         <link rel="stylesheet" href="nav.css">
-        <!-- Custom Google Font used here -->
         <!-- Links to fonts Montserrat and Open Sans from Google Fonts -->
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
         <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
         <link rel="shortcut icon" type="image/x-icon" href="images/favicon.ico">
     </head>
@@ -32,7 +30,9 @@
                 </div>
 
                 <!-- Hamburger/Mobile-only navigation -->
-                <input type="checkbox" id="mobile-menu-toggle">
+                <input type="checkbox" 
+                       id="mobile-menu-toggle"
+                       aria-label="Toggle navigation menu">
                 <label for="mobile-menu-toggle" class="hamburger">☰</label>
                     
                     <!-- Mobile-only navigation menu -->
@@ -77,7 +77,7 @@
                     </div>
                     <div class="bio-content">
                         <h1>About Me</h1>
-                        <p>My name is Adam Hemmann. I was born in Columbia, Missouri, and still live there with my family. For the past 15 years I have worked for an online printing company called Mpix where I currently serve as the purchasing and inventory manager. Working full time, raising a family, and being enrolled part time in school does not leave a ton of free time. That is not a complaint, though; I am fortunate to have such a full life. When I do have some free time, I usually like to spend it reading, going to my son's baseball games, or running. My wife and I recently completed a half marathon at the beginning of November. I am proud of the fact that I am able to balance a career, family, and continuing my education while working toward my long-term educational and professional goals.</p>
+                        <p>My name is Adam Hemmann. I was born in Columbia, Missouri, and still live there with my family. For the past 15 years I have worked for an online printing company called Mpix where I currently serve as the purchasing and inventory manager. Working full time, raising a family, and attending school part time do not leave much free time. That is not a complaint, though; I am fortunate to have such a full life. When I do have some free time, I usually like to spend it reading, going to my son's baseball games, or running. My wife and I completed a half marathon at the beginning of November. I am proud to be able to balance my career, family, and education while working toward my long-term educational and professional goals.</p>
                     </div>
                 </div>
             </section>
@@ -91,17 +91,20 @@
                         </video>
                         <!-- Resume download button -->
                         <div class="resume-button">
-                            <a href="images/HemmannResume.pdf">Download my Resume</a>
+                            <a href="images/HemmannResume.pdf">Download My Resume</a>
                         </div>
                     </div>
                     <div class="career-overview-content">
                         <h2>Career Overview</h2>
-                        <p>I began my career at Miller's Professional Imaging in Columbia, Missouri as a seasonal production team member in August 2011, working in the Print Finishing Department. If I'm being honest, I initially took the job primarily because it offered health insurance, and I was about to lose coverage under my parents' plan after turning 26. What began as a practical decision, however, turned into a long-term career with opportunities for growth and advancement.</p>
+                        <p>I began my career at Miller's Professional Imaging in Columbia, Missouri, as a seasonal production team member in August 2011, working in the Print Finishing Department. If I'm being honest, I initially took the job primarily because it offered health insurance, and I was about to lose coverage under my parents' plan after turning 26. What began as a practical decision, however, turned into a long-term career with opportunities for growth and advancement.</p>
                         <p>After nearly four years with the company, I received my first promotion to Finish Department Lead in July 2015. Serving as a department lead opened my eyes to what it means to manage and lead a team while also giving me my first experience managing product inventory. In February 2020, I was promoted to Warehouse Manager, a role that significantly expanded my responsibilities from managing inventory for a single department to overseeing product inventory across the company. Two years later, in February 2022, I was promoted to my current role as Purchasing Manager.</p>
                     </div>
+                    <!-- This div is used to force a page break before the table
+                         so it is not cut in half when printing the page -->
+                    <!-- <div class="page-break"></div> -->
                     <div class="career-overview-table-container">
                         <table class="career-overview-table">
-                            <caption>My Career Journey At A Glance</caption>
+                            <caption>My Career Journey at a Glance</caption>
                             <thead>
                                 <tr>
                                     <th scope="col">Company</th>
