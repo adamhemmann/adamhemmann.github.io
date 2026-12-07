@@ -572,14 +572,10 @@ Begin contact.html styles
         url("images/contacthero.png");
 }
 .contact-page-content {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 3rem;
     width: 100%;
     max-width: 110rem;
     margin-inline: auto;
     padding: 4rem 2rem;
-    align-items: start;
 }
     /* Ensure form colors are in-line with the rest of the site */
 .contact-form-container {
@@ -593,7 +589,7 @@ Begin contact.html styles
     display: grid;
     gap: 2rem;
     /* Custom font Open Sans from Google Fonts with fallback */
-    font-family: "Open Sans", sans-serif;
+    font-family: Open Sans, sans-serif;
     font-size: 1.6rem;
     line-height: 1.5;
     color: #1F3B5B;
@@ -733,10 +729,10 @@ Begin footer styles
 }
 @media (max-width: 768px) {
     .footer div {
-        margin: .75rem 1.25rem;
+        margin: .5rem 1rem;
     }
     .footer div p {
-        font-size: 1rem;
+        font-size: .85rem;
     }
 }
 
